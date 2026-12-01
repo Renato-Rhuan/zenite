@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".4" r=".8">
+      <stop offset="0" stop-color="#18223a"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3a64e0" fill-opacity=".22"/>
+    </pattern>
+    <g id="carline" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path vector-effect="non-scaling-stroke" d="M40 330 C36 296 52 268 96 258 L232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248 C862 256 930 270 968 296 C984 308 988 326 976 338 L950 352 L110 352 C70 352 44 346 40 330 Z"/>
+      <path vector-effect="non-scaling-stroke" d="M262 240 C308 208 368 188 440 184 C520 180 590 184 646 206 L742 244 Z" opacity=".7"/>
+      <circle vector-effect="non-scaling-stroke" cx="230" cy="352" r="58"/>
+      <circle vector-effect="non-scaling-stroke" cx="790" cy="352" r="58"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- Cards laterais (opacidade reduzida: não selecionados) -->
+  <g opacity=".5">
+    <rect x="35" y="150" width="230" height="300" rx="18" fill="#10151e" stroke="#2a3342" stroke-width="2"/>
+    <use href="#carline" xlink:href="#carline" transform="translate(41.6 239.6) scale(.21)" stroke="#8b93a0" stroke-width="2"/>
+    <rect x="65" y="370" width="120" height="10" rx="5" fill="#2a3342"/>
+    <rect x="65" y="392" width="80" height="8" rx="4" fill="#232b38"/>
+
+    <rect x="535" y="150" width="230" height="300" rx="18" fill="#10151e" stroke="#2a3342" stroke-width="2"/>
+    <use href="#carline" xlink:href="#carline" transform="translate(536.6 239.6) scale(.21)" stroke="#8b93a0" stroke-width="2"/>
+    <rect x="565" y="370" width="120" height="10" rx="5" fill="#2a3342"/>
+    <rect x="565" y="392" width="80" height="8" rx="4" fill="#232b38"/>
+  </g>
+
+  <!-- Card selecionado -->
+  <rect x="285" y="110" width="230" height="380" rx="18" fill="#121a2a" stroke="#3a64e0" stroke-width="2.5"/>
+  <use href="#carline" xlink:href="#carline" transform="translate(281.8 234) scale(.23)" stroke="#9db8ff" stroke-width="2.5"/>
+  <rect x="315" y="390" width="140" height="12" rx="6" fill="#3a64e0"/>
+  <rect x="315" y="414" width="100" height="9" rx="4.5" fill="#2a3a63"/>
+  <rect x="315" y="436" width="60" height="9" rx="4.5" fill="#2a3a63"/>
+
+  <!-- Colchetes de seleção -->
+  <g fill="none" stroke="#9db8ff" stroke-width="4" stroke-linecap="round">
+    <path d="M268 138 V102 H304"/><path d="M532 138 V102 H496"/>
+    <path d="M268 462 V498 H304"/><path d="M532 462 V498 H496"/>
+  </g>
+
+  <!-- Selo de aprovação -->
+  <circle cx="490" cy="144" r="20" fill="#3a64e0"/>
+  <path d="M480 144 L487 151 L500 137" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

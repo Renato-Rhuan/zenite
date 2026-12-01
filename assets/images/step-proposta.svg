@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx=".6" cy=".35" r=".85">
+      <stop offset="0" stop-color="#18223a"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3a64e0" fill-opacity=".22"/>
+    </pattern>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b82ee"/>
+      <stop offset="1" stop-color="#1c3fa8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- Documento da proposta -->
+  <rect x="60" y="80" width="330" height="440" rx="18" fill="#10151e" stroke="#2a3342" stroke-width="2"/>
+  <rect x="90" y="114" width="150" height="14" rx="7" fill="#3a64e0"/>
+  <rect x="90" y="140" width="100" height="9" rx="4.5" fill="#2a3a63"/>
+  <g fill="#232b38">
+    <rect x="90" y="188" width="120" height="9" rx="4.5"/><rect x="290" y="188" width="70" height="9" rx="4.5"/>
+    <rect x="90" y="220" width="150" height="9" rx="4.5"/><rect x="300" y="220" width="60" height="9" rx="4.5"/>
+    <rect x="90" y="252" width="100" height="9" rx="4.5"/><rect x="280" y="252" width="80" height="9" rx="4.5"/>
+    <rect x="90" y="284" width="130" height="9" rx="4.5"/><rect x="300" y="284" width="60" height="9" rx="4.5"/>
+  </g>
+  <line x1="90" y1="326" x2="360" y2="326" stroke="#2a3342" stroke-width="2"/>
+  <rect x="90" y="346" width="90" height="12" rx="6" fill="#9db8ff"/>
+  <rect x="270" y="346" width="90" height="12" rx="6" fill="#9db8ff"/>
+
+  <!-- Assinatura -->
+  <path d="M96 450 C112 408 128 408 130 440 C132 466 150 420 164 428 C178 436 164 462 190 440 C206 426 214 438 232 432 L290 432" fill="none" stroke="#5b82ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="90" y1="472" x2="300" y2="472" stroke="#2a3342" stroke-width="2"/>
+  <circle cx="330" cy="448" r="26" fill="none" stroke="#3a64e0" stroke-width="3"/>
+  <path d="M319 448 L327 456 L342 440" fill="none" stroke="#3a64e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Medidor -->
+  <path d="M470 230 A100 100 0 0 1 670 230" fill="none" stroke="#232b38" stroke-width="16" stroke-linecap="round"/>
+  <path d="M470 230 A100 100 0 0 1 628.8 149.1" fill="none" stroke="#3a64e0" stroke-width="16" stroke-linecap="round"/>
+  <g stroke="#8b93a0" stroke-opacity=".6" stroke-width="2" stroke-linecap="round">
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(0 570 230)"/>
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(36 570 230)"/>
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(72 570 230)"/>
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(108 570 230)"/>
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(144 570 230)"/>
+    <line x1="448" y1="230" x2="458" y2="230" transform="rotate(180 570 230)"/>
+  </g>
+  <line x1="570" y1="230" x2="615.8" y2="166.9" stroke="#f5f6f8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="570" cy="230" r="10" fill="#f5f6f8"/>
+  <rect x="520" y="256" width="100" height="12" rx="6" fill="#3a64e0"/>
+  <rect x="535" y="278" width="70" height="8" rx="4" fill="#2a3a63"/>
+
+  <!-- Parcelas -->
+  <g fill="url(#bar)">
+    <rect x="450" y="456" width="30" height="44" rx="5"/>
+    <rect x="494" y="436" width="30" height="64" rx="5"/>
+    <rect x="538" y="416" width="30" height="84" rx="5"/>
+    <rect x="582" y="396" width="30" height="104" rx="5"/>
+    <rect x="626" y="376" width="30" height="124" rx="5"/>
+  </g>
+  <line x1="436" y1="504" x2="676" y2="504" stroke="#2a3342" stroke-width="2"/>
+</svg>

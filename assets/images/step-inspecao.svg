@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".5" r=".8">
+      <stop offset="0" stop-color="#16203a"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3a64e0" fill-opacity=".22"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a64e0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3a64e0" stop-opacity=".42"/>
+    </linearGradient>
+    <g id="chip">
+      <rect width="118" height="28" rx="14" fill="#121a2a" stroke="#3a64e0" stroke-width="1.5"/>
+      <circle cx="16" cy="14" r="8" fill="#3a64e0"/>
+      <path d="M12.5 14 L15.5 17 L20 11.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="32" y="10" width="72" height="8" rx="4" fill="#2a3a63"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- Carro (contorno) — escala .74 -->
+  <g transform="translate(20.4 117.6) scale(.74)" fill="none" stroke="#9db8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path vector-effect="non-scaling-stroke" d="M40 330 C36 296 52 268 96 258 L232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248 C862 256 930 270 968 296 C984 308 988 326 976 338 L950 352 L110 352 C70 352 44 346 40 330 Z"/>
+    <path vector-effect="non-scaling-stroke" d="M262 240 C308 208 368 188 440 184 C520 180 590 184 646 206 L742 244 Z" opacity=".65"/>
+    <path vector-effect="non-scaling-stroke" d="M470 184 L470 242" opacity=".5"/>
+    <circle vector-effect="non-scaling-stroke" cx="230" cy="352" r="58"/>
+    <circle vector-effect="non-scaling-stroke" cx="230" cy="352" r="30" opacity=".5"/>
+    <circle vector-effect="non-scaling-stroke" cx="790" cy="352" r="58"/>
+    <circle vector-effect="non-scaling-stroke" cx="790" cy="352" r="30" opacity=".5"/>
+  </g>
+
+  <!-- Faixa de varredura -->
+  <rect x="330" y="150" width="90" height="360" fill="url(#scan)"/>
+  <line x1="420" y1="150" x2="420" y2="510" stroke="#c4d6ff" stroke-width="2.5"/>
+
+  <!-- Lente sobre a roda dianteira -->
+  <circle cx="605" cy="378" r="70" fill="none" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- Pontos verificados -->
+  <g fill="none" stroke="#3a64e0" stroke-width="3">
+    <circle cx="346" cy="245" r="14"/><circle cx="664" cy="312" r="14"/>
+    <circle cx="605" cy="378" r="14"/><circle cx="191" cy="378" r="14"/>
+  </g>
+  <g fill="#c4d6ff">
+    <circle cx="346" cy="245" r="5"/><circle cx="664" cy="312" r="5"/>
+    <circle cx="605" cy="378" r="5"/><circle cx="191" cy="378" r="5"/>
+  </g>
+
+  <!-- Linhas guia + chips -->
+  <g stroke="#3a64e0" stroke-opacity=".7" stroke-width="1.8">
+    <line x1="346" y1="231" x2="346" y2="168"/>
+    <line x1="664" y1="298" x2="664" y2="212"/>
+    <line x1="605" y1="392" x2="605" y2="470"/>
+    <line x1="191" y1="392" x2="191" y2="470"/>
+  </g>
+  <use href="#chip" xlink:href="#chip" x="287" y="140"/>
+  <use href="#chip" xlink:href="#chip" x="605" y="184"/>
+  <use href="#chip" xlink:href="#chip" x="546" y="470"/>
+  <use href="#chip" xlink:href="#chip" x="132" y="470"/>
+
+  <!-- Régua -->
+  <g stroke="#8b93a0" stroke-opacity=".55" stroke-width="1.5">
+    <line x1="50" y1="548" x2="750" y2="548"/>
+    <path d="M50 548 v-8 M90 548 v-8 M130 548 v-8 M170 548 v-8 M210 548 v-8 M250 548 v-8 M290 548 v-8 M330 548 v-8 M370 548 v-8 M410 548 v-8 M450 548 v-8 M490 548 v-8 M530 548 v-8 M570 548 v-8 M610 548 v-8 M650 548 v-8 M690 548 v-8 M730 548 v-8"/>
+    <path d="M50 548 v-16 M150 548 v-16 M250 548 v-16 M350 548 v-16 M450 548 v-16 M550 548 v-16 M650 548 v-16 M750 548 v-16"/>
+  </g>
+</svg>

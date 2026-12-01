@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500">
+  <!--
+    PLACEHOLDER DE VEÍCULO — ilustração de estúdio (16:10).
+    Substitua pelas fotos reais de cada veículo (campo "imagem" em js/data.js).
+  -->
+  <defs>
+    <radialGradient id="spot" cx=".5" cy=".42" r=".7">
+      <stop offset="0" stop-color="#1d2a47"/>
+      <stop offset=".6" stop-color="#0d121c"/>
+      <stop offset="1" stop-color="#06080c"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141c2b"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3550"/>
+      <stop offset=".45" stop-color="#151c2b"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a64e0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c4d6ff"/>
+      <stop offset="1" stop-color="#3a64e0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c4272"/>
+      <stop offset="1" stop-color="#0b111c"/>
+    </linearGradient>
+    <linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="reflMask" maskUnits="userSpaceOnUse" x="0" y="340" width="800" height="160">
+      <rect x="0" y="340" width="800" height="160" fill="url(#reflFade)"/>
+    </mask>
+    <filter id="blur6" x="-10%" y="-300%" width="120%" height="700%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glowF" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+
+    <g id="wheel">
+      <circle r="58" fill="#080a0e" stroke="#1d232e" stroke-width="3"/>
+      <circle r="40" fill="#10141b" stroke="#3a64e0" stroke-opacity=".75" stroke-width="3"/>
+      <g stroke="#3a64e0" stroke-opacity=".6" stroke-width="4" stroke-linecap="round">
+        <line x1="0" y1="-34" x2="0" y2="-10"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(72)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(144)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(216)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(288)"/>
+      </g>
+      <circle r="8" fill="#1d232e"/>
+    </g>
+
+    <g id="car">
+      <path d="M40 330 C36 296 52 268 96 258 L232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248 C862 256 930 270 968 296 C984 308 988 326 976 338 L950 352 L110 352 C70 352 44 346 40 330 Z" fill="url(#body)"/>
+      <path d="M232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M262 240 C308 208 368 188 440 184 C520 180 590 184 646 206 L742 244 Z" fill="url(#glass)"/>
+      <path d="M470 184 L470 242" stroke="#05070a" stroke-width="5"/>
+      <path d="M96 292 C380 270 700 270 962 304" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+      <path d="M470 242 L462 340 M470 242 L690 250" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+      <circle cx="230" cy="352" r="66" fill="#05070a"/>
+      <circle cx="790" cy="352" r="66" fill="#05070a"/>
+      <use href="#wheel" xlink:href="#wheel" x="230" y="352"/>
+      <use href="#wheel" xlink:href="#wheel" x="790" y="352"/>
+      <path d="M940 296 L974 306 L962 318 L930 309 Z" fill="#e6efff"/>
+      <path d="M44 300 L72 298 L68 312 L42 314 Z" fill="#d6404c"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#spot)"/>
+  <rect y="338" width="800" height="162" fill="url(#floor)"/>
+  <line x1="0" y1="338" x2="800" y2="338" stroke="#3a64e0" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <g mask="url(#reflMask)" opacity=".55">
+    <use href="#car" xlink:href="#car" transform="translate(40 635) scale(.72 -.72)"/>
+  </g>
+  <ellipse cx="408" cy="342" rx="340" ry="10" fill="#000" opacity=".65" filter="url(#blur6)"/>
+  <use href="#car" xlink:href="#car" transform="translate(40 45) scale(.72)"/>
+  <ellipse cx="718" cy="259" rx="14" ry="6" fill="#cfe0ff" opacity=".7" filter="url(#glowF)"/>
+</svg>

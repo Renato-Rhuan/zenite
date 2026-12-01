@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <!--
+    HERO BG — cena de showroom original (Zênite Motors).
+    Para usar uma foto real: salve como assets/images/hero-bg.jpg (1920x1080 ou maior)
+    e troque o src da <img> dentro de .hero-bg no index.html.
+  -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060a"/>
+      <stop offset=".62" stop-color="#0c1322"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121a28"/>
+      <stop offset="1" stop-color="#080a0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3a64e0" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3a64e0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9db8ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#9db8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26304a"/>
+      <stop offset=".45" stop-color="#131a28"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a64e0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c4d6ff"/>
+      <stop offset="1" stop-color="#3a64e0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c4272"/>
+      <stop offset="1" stop-color="#0b111c"/>
+    </linearGradient>
+    <linearGradient id="beamHead" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dbe7ff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#dbe7ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="reflMask" maskUnits="userSpaceOnUse" x="0" y="880" width="1920" height="200">
+      <rect x="0" y="880" width="1920" height="200" fill="url(#reflFade)"/>
+    </mask>
+    <filter id="blur8" x="-10%" y="-300%" width="120%" height="700%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="glowF" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+
+    <g id="wheel">
+      <circle r="58" fill="#080a0e" stroke="#1d232e" stroke-width="3"/>
+      <circle r="40" fill="#10141b" stroke="#3a64e0" stroke-opacity=".7" stroke-width="3"/>
+      <g stroke="#3a64e0" stroke-opacity=".55" stroke-width="4" stroke-linecap="round">
+        <line x1="0" y1="-34" x2="0" y2="-10"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(72)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(144)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(216)"/>
+        <line x1="0" y1="-34" x2="0" y2="-10" transform="rotate(288)"/>
+      </g>
+      <circle r="8" fill="#1d232e"/>
+    </g>
+
+    <g id="car">
+      <path d="M40 330 C36 296 52 268 96 258 L232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248 C862 256 930 270 968 296 C984 308 988 326 976 338 L950 352 L110 352 C70 352 44 346 40 330 Z" fill="url(#body)"/>
+      <path d="M232 244 C282 206 352 176 440 170 C530 164 612 172 676 200 L800 248" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M262 240 C308 208 368 188 440 184 C520 180 590 184 646 206 L742 244 Z" fill="url(#glass)"/>
+      <path d="M470 184 L470 242" stroke="#05070a" stroke-width="5"/>
+      <path d="M96 292 C380 270 700 270 962 304" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+      <path d="M470 242 L462 340 M470 242 L690 250" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+      <circle cx="230" cy="352" r="66" fill="#05070a"/>
+      <circle cx="790" cy="352" r="66" fill="#05070a"/>
+      <use href="#wheel" xlink:href="#wheel" x="230" y="352"/>
+      <use href="#wheel" xlink:href="#wheel" x="790" y="352"/>
+      <path d="M940 296 L974 306 L962 318 L930 309 Z" fill="#e6efff"/>
+      <path d="M44 300 L72 298 L68 312 L42 314 Z" fill="#d6404c"/>
+    </g>
+  </defs>
+
+  <!-- Ambiente -->
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <ellipse cx="1350" cy="640" rx="900" ry="380" fill="url(#glow)"/>
+
+  <!-- Painéis de luz do teto -->
+  <g>
+    <polygon points="980,0 1100,0 1500,700 1270,700" fill="url(#beam)"/>
+    <polygon points="1240,0 1330,0 1640,700 1470,700" fill="url(#beam)" opacity=".7"/>
+    <polygon points="720,0 810,0 1130,700 960,700" fill="url(#beam)" opacity=".5"/>
+  </g>
+
+  <!-- Piso em perspectiva -->
+  <rect y="700" width="1920" height="380" fill="url(#floor)"/>
+  <ellipse cx="1350" cy="700" rx="900" ry="70" fill="url(#glow)" opacity=".8"/>
+  <g stroke="#7da0ff" stroke-opacity=".13" stroke-width="1.4">
+    <line x1="1350" y1="700" x2="-700" y2="1080"/><line x1="1350" y1="700" x2="-250" y2="1080"/>
+    <line x1="1350" y1="700" x2="200" y2="1080"/><line x1="1350" y1="700" x2="650" y2="1080"/>
+    <line x1="1350" y1="700" x2="1100" y2="1080"/><line x1="1350" y1="700" x2="1600" y2="1080"/>
+    <line x1="1350" y1="700" x2="2050" y2="1080"/><line x1="1350" y1="700" x2="2500" y2="1080"/>
+    <line x1="1350" y1="700" x2="2950" y2="1080"/>
+  </g>
+  <g stroke="#7da0ff" stroke-opacity=".12" stroke-width="1.4">
+    <line x1="0" y1="722" x2="1920" y2="722"/><line x1="0" y1="750" x2="1920" y2="750"/>
+    <line x1="0" y1="788" x2="1920" y2="788"/><line x1="0" y1="836" x2="1920" y2="836"/>
+    <line x1="0" y1="900" x2="1920" y2="900"/><line x1="0" y1="984" x2="1920" y2="984"/>
+    <line x1="0" y1="1076" x2="1920" y2="1076"/>
+  </g>
+
+  <!-- Reflexo -->
+  <g mask="url(#reflMask)" opacity=".5">
+    <use href="#car" xlink:href="#car" transform="translate(900 1249) scale(.9 -.9)"/>
+  </g>
+
+  <!-- Facho dos faróis -->
+  <polygon points="1758,782 1920,730 1920,850" fill="url(#beamHead)"/>
+
+  <!-- Carro -->
+  <ellipse cx="1360" cy="884" rx="450" ry="14" fill="#000" opacity=".6" filter="url(#blur8)"/>
+  <use href="#car" xlink:href="#car" transform="translate(900 511) scale(.9)"/>
+  <ellipse cx="1759" cy="787" rx="22" ry="9" fill="#cfe0ff" opacity=".75" filter="url(#glowF)"/>
+</svg>
